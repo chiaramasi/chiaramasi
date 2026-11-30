@@ -1,10 +1,8 @@
 ## Hi 👋 My name is Chiara!
 
-- 👩🏻‍💻 MSc student in **Artificial Intelligence and Data Engineering** (graduating April 2027)
+- 👩🏻‍💻 MSc student in **Artificial Intelligence and Data Engineering**
 - 🎓 Bachelor's Degree in Computer Engineering
 - 🏛️ University of Pisa
-- 🔬 Thesis: *Energy-Efficient Resource Allocation for Multisite LLM Inference Serving*
-- 🇮🇹 Made in Italy
 
 ### Languages and tools
 
